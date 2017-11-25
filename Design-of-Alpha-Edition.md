@@ -1,5 +1,7 @@
 # Main Page
 
+![Main Page Mockup](https://i.imgur.com/IjJ6edI.png)
+
 ## Right Header
 * "New Game" button - to create a new game
 * "Login" button / "Logout" button - login and logout
