@@ -42,7 +42,7 @@
 * Submit - submit to steemitgame and wait for auditing
 
 ## "Edit Game xxx" Page
-* * Cover Image - (TODO: size limitation)
+* Cover Image - (TODO: size limitation)
 * Title - Max 128 characters; saved to local db, but not sent to steemit
 * Description - Max 3000 characters; saved to local db, but not sent to steemit
 * Category - a selectable item list (TODO: category items)
@@ -52,3 +52,25 @@
 * Activity Description - the same as "Description"; sent to steemit, but not saved to local db
 * "Update Current Activity" button - update current activity information; update to steemit 
 * "Publish New Activity" button - publish a new activity; sent to steemit
+
+## "Audit Games" Page
+* Audit team use this page to browse all games, to verify whether the games are according to some regular RULES.
+* System have a config list of auditors
+* All auditors should also login by their steemit accounts
+* Game status: "Waiting for Audit", "Published", "Declined"
+* Only "Published" Game can be shown on our web site
+* A "Waiting for Audit" game could be declined by auditor and its status to be "Declined" - eg. new submitted game is declined by auditor, so not show on our web site
+* A "Published" game could be declined by auditor and its status to be "Declined" - eg. a published game is reported by some players as "Bad" game, then auditor can judge it and decline it then
+* Audit comment could be implemented by using steemit comment, which is posted under the parent post
+
+## "Playing Game" Page
+* Title
+* Author
+* HTML5 Canvas (Game Play itself)
+* Payout (Total)
+* Votes (Total)
+* Report - Let players report "Bad" games, and then the auditors will look into and judge then
+* Description - Game description
+* Current Activity - The latest "Activity" post, query from steemit directly
+* Comments List - Comments based on the latest "Activity" post, query from steemit directly
+
