@@ -85,6 +85,9 @@
 * Audit comment could be implemented by using steemit comment, which is posted under the parent post
 
 ## "Playing Game" Page
+
+![Playing Game](https://i.imgur.com/V95sYY6.png)
+
 * Title
 * Author
 * HTML5 Canvas (Game Play itself)
