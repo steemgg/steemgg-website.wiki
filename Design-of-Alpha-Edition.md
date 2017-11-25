@@ -62,6 +62,9 @@
 * "Publish New Activity" button - publish a new activity; sent to steemit
 
 ## "Submitted Games" Page
+
+![Audit Page](https://i.imgur.com/BaTwiNt.png)
+
 * Audit team use this page to browse all games, to verify whether the games are according to some regular RULES.
 * System have a config list of auditors
 * All auditors should also login by their steemit accounts
@@ -71,6 +74,9 @@
 * Audit comment could be implemented by using steemit comment, which is posted under the parent post
 
 ## "Reported Games" Page
+
+![Audit Page](https://i.imgur.com/BaTwiNt.png)
+
 * Audit team use this page to browse all reported games, to verify whether the games are according to some regular RULES.
 * System have a config list of auditors
 * All auditors should also login by their steemit accounts
