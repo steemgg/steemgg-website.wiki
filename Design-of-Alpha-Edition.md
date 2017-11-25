@@ -61,13 +61,20 @@
 * "Update Current Activity" button - update current activity information; update to steemit 
 * "Publish New Activity" button - publish a new activity; sent to steemit
 
-## "Audit Games" Page
+## "Submitted Games" Page
 * Audit team use this page to browse all games, to verify whether the games are according to some regular RULES.
 * System have a config list of auditors
 * All auditors should also login by their steemit accounts
-* Game status: "Waiting for Audit", "Published", "Declined"
+* Game status: "Submitted", "Published", "Declined"
 * Only "Published" Game can be shown on our web site
-* A "Waiting for Audit" game could be declined by auditor and its status to be "Declined" - eg. new submitted game is declined by auditor, so not show on our web site
+* A "Submitted" game could be declined by auditor and its status to be "Declined" - eg. new submitted game is declined by auditor, so not show on our web site
+* Audit comment could be implemented by using steemit comment, which is posted under the parent post
+
+## "Reported Games" Page
+* Audit team use this page to browse all reported games, to verify whether the games are according to some regular RULES.
+* System have a config list of auditors
+* All auditors should also login by their steemit accounts
+* Game status: "Waiting for Audit", "Published", "Declined"
 * A "Published" game could be declined by auditor and its status to be "Declined" - eg. a published game is reported by some players as "Bad" game, then auditor can judge it and decline it then
 * Audit comment could be implemented by using steemit comment, which is posted under the parent post
 
