@@ -40,3 +40,15 @@
 * Activity Title - the same as "Title"; sent to steemit, but not saved to local db
 * Activity Description - the same as "Description"; sent to steemit, but not saved to local db
 * Submit - submit to steemitgame and wait for auditing
+
+## "Edit Game xxx" Page
+* * Cover Image - (TODO: size limitation)
+* Title - Max 128 characters; saved to local db, but not sent to steemit
+* Description - Max 3000 characters; saved to local db, but not sent to steemit
+* Category - a selectable item list (TODO: category items)
+* Upload - upload the zip file of game
+* "Update Game Info" button - Only update game information, not sent to steemit 
+* Activity Title - the same as "Title"; sent to steemit, but not saved to local db
+* Activity Description - the same as "Description"; sent to steemit, but not saved to local db
+* "Update Current Activity" button - update current activity information; update to steemit 
+* "Publish New Activity" button - publish a new activity; sent to steemit
