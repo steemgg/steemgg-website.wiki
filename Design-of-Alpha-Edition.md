@@ -1,6 +1,6 @@
 # Main Page
 
-![Main Page Mockup](https://i.imgur.com/IjJ6edI.png)
+![Main Page Mockup](https://i.imgur.com/r17OcPd.png)
 
 ## Right Header
 * "New Game" button - to create a new game
