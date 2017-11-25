@@ -34,6 +34,9 @@
 * At the right bottom corner of this category, there is a "More>>>" button/link; If players click this button/link, then go to "Top Voted Games" Page, to browser all the top voted games
 
 ## "Create New Game" Page
+
+![Create New Game](https://i.imgur.com/36dMhOE.png)
+
 * Cover Image - (TODO: size limitation)
 * Title - Max 128 characters; saved to local db, but not sent to steemit
 * Description - Max 3000 characters; saved to local db, but not sent to steemit
