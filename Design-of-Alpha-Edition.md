@@ -47,6 +47,9 @@
 * Submit - submit to steemitgame and wait for auditing
 
 ## "Edit Game xxx" Page
+
+![Edit Game](https://i.imgur.com/Mz0micU.png)
+
 * Cover Image - (TODO: size limitation)
 * Title - Max 128 characters; saved to local db, but not sent to steemit
 * Description - Max 3000 characters; saved to local db, but not sent to steemit
