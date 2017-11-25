@@ -65,6 +65,8 @@
 
 ![Audit Page](https://i.imgur.com/BaTwiNt.png)
 
+![Audit Game Status](https://i.imgur.com/OtFT5YE.png)
+
 * Audit team use this page to browse all games, to verify whether the games are according to some regular RULES.
 * System have a config list of auditors
 * All auditors should also login by their steemit accounts
@@ -76,6 +78,8 @@
 ## "Reported Games" Page
 
 ![Audit Page](https://i.imgur.com/BaTwiNt.png)
+
+![Audit Game Status](https://i.imgur.com/OtFT5YE.png)
 
 * Audit team use this page to browse all reported games, to verify whether the games are according to some regular RULES.
 * System have a config list of auditors
