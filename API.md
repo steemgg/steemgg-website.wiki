@@ -1,4 +1,5 @@
-## Upload File API：http://yoursite/upload
+## Upload File API
+http://yoursite/upload
 
 ```
 curl --request POST \
@@ -20,3 +21,12 @@ Response:
     "ipfsHash": "QmUNLLsPACCz1vLxQVkXqqLX5R1X345qqfHbsf67hvA3Nn"
 }
 ```
+
+## User Info (Steemit Callback)
+
+http://yousite/me?token=xxxx
+
+## Login Auth (ConnectSteemit v2)
+
+https://v2.steemconnect.com/oauth2/authorize?client_id=steemitgame.app&redirect_uri=http%3A%2F%2Fdev.steemitgame.com%2Fcallback&scope=login,offline,vote,comment,comment_delete,comment_options,custom_json,claim_reward_balance
+
