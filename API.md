@@ -1,10 +1,11 @@
 # Upload File API：http://yoursite/upload
-
+``
 curl --request POST \
   --url http://yoursite/upload \
   --header 'content-type: multipart/form-data; boundary=----WebKitFormBoundary7MA4YWxkTrZu0gW' \
   --form file=undefined
-
+``
+``
 response:
 {
     "uploaded": true,
@@ -17,3 +18,4 @@ response:
     },
     "ipfsHash": "QmUNLLsPACCz1vLxQVkXqqLX5R1X345qqfHbsf67hvA3Nn"
 }
+``
