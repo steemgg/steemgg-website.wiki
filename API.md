@@ -28,7 +28,7 @@ http://yousite/me?token=xxxx
 
 ```
 curl --request GET \
-  --url 'http://dev.steemitgame.com/me?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYXBwIiwicHJveHkiOiJzdGVlbWl0Z2FtZS5hcHAiLCJ1c2VyIjoiYm9uam92aXMiLCJzY29wZSI6WyJsb2dpbiIsIfZGVsZXRlIiwiY29tbWVudF9vcHRpb25zIiwiY3VzdG9tX2pzb24iLCJjbGFpbV9yZXdhcmRfYmFsYW5jZSJdLCJpYXQiOjE1MTE4NTI5OUV-2KvvgKDqrNHapvBvmir1Mfe4'
+  --url 'http://yoursite/me?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYXBwIiwicHJveHkiOiJzdGVlbWl0Z2FtZS5hcHAiLCJ1c2VyIjoiYm9uam92aXMiLCJzY29wZSI6WyJsb2dpbiIsIfZGVsZXRlIiwiY29tbWVudF9vcHRpb25zIiwiY3VzdG9tX2pzb24iLCJjbGFpbV9yZXdhcmRfYmFsYW5jZSJdLCJpYXQiOjE1MTE4NTI5OUV-2KvvgKDqrNHapvBvmir1Mfe4'
 ```
 
 ## Login Auth (ConnectSteemit v2)
