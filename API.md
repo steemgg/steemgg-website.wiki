@@ -91,11 +91,11 @@ Cookie: at=apple
 Content-Type: application/json
 ```
 Request:
-```json
+```
 {
-    "page": 1,        // Optional
-    "pagesize": "20", // Optional
-    "type": "verify"  // index, me ,verify
+    "page": 1,          /*Optional*/
+    "pagesize": "20",   /*Optional*/
+    "type": "verify"    /*index, me ,verify*/
 }
 ```
 
