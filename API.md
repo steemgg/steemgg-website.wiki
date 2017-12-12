@@ -2,7 +2,7 @@
 ### POST /upload
 
 ```
-Cookie: at=apple
+Cookie: at=xxx
 Content-Type: image/jpeg
 Content-Disposition: form-data; name="file"; filename="001.jpg"
 ```
@@ -24,7 +24,7 @@ Response:
 ### GET /me
 
 ```
-Cookie: at=orange
+Cookie: at=xxx
 ```
 Response:
 ```json
@@ -45,7 +45,7 @@ Response:
 ### POST /add
 
 ```
-Cookie: at=apple
+Cookie: at=xx
 Content-Type: application/json
 ```
 Request:
@@ -87,7 +87,7 @@ Response:
 ### POST /list
 
 ```
-Cookie: at=apple
+Cookie: at=xxx
 Content-Type: application/json
 ```
 Request:
