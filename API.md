@@ -141,6 +141,14 @@ Response:
     ]
 }
 ```
+## Logout
+GET /logout 
+Response:
+```json
+{
+    "resCode": 0
+}
+```
 
 ## Login Auth (ConnectSteemit v2)
 
