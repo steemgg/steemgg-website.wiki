@@ -8,16 +8,13 @@ Content-Disposition: form-data; name="file"; filename="001.jpg"
 ```
 Response:
 ```json
-{
-    "resCode": 0,
-    "resData": [
-        {
-            "path": "1513060596726..jpg",
-            "hash": "QmRCgYKZ8vyHu7E2KhLMhYkkgjTvizizRGQ3LmZrPCnpF1",
-            "size": 202091
-        }
-    ]
-}
+[
+    {
+        "path": "1513151572814..jpg",
+        "hash": "QmRCgYKZ8vyHu7E2KhLMhYkkgjTvizizRGQ3LmZrPCnpF1",
+        "size": 202091
+    }
+]
 ```
 
 ## User Info (Steemit Callback)
@@ -29,20 +26,17 @@ Cookie: at=xxx
 Response:
 ```json
 {
-    "resCode": 0,
-    "resData": {
-        "id": 9,
-        "username": "orange",
-        "userid": 8888,
-        "role": 0,                
-        "status": 1,
-        "createtime": 1512979468
-    }
+    "id": 9,
+    "username": "orange",
+    "userid": 8888,
+    "role": 0,
+    "status": 1,
+    "createtime": 1512979468
 }
 ```
 
 ## Greate Game
-### POST /add
+### POST /game
 
 ```
 Cookie: at=xx
@@ -64,39 +58,31 @@ Request:
 Response:
 ```json
 {
-    "resCode": 0,
-    "resData": {
-        "title": "steemitgame",
-        "coverImg": "xxx",
-        "desc": "steemit desc",
-        "category": "cate1",
-        "gameIndex": "xxxx",
-        "activity": "sdfsd",
-        "comment": "xxxx",
-        "userid": 88,
-        "account": "apple",
-        "status": 1,
-        "createtime": 1513060689,
-        "updatetime": 1513060689,
-        "id": 21
-    }
+    "title": "steemitgame",
+    "coverImg": "xxx",
+    "desc": "steemit desc",
+    "category": "cate1",
+    "gameIndex": "xxxx",
+    "activity": "sdfsd",
+    "comment": "xxxx",
+    "userid": 88,
+    "account": "apple",
+    "status": 0,
+    "createtime": 1513151706,
+    "updatetime": 1513151706,
+    "id": 25
 }
 ```
 
 ## List Game
-### POST /list
+### GET /list
 
 ```
 Cookie: at=xxx
-Content-Type: application/json
 ```
 Request:
 ```
-{
-    "page": 1,          /*Optional*/
-    "pagesize": "20",   /*Optional*/
-    "type": "verify"    /*index, me ,verify*/
-}
+offset=0&limit=2&type=index,me,verify
 ```
 
 Response:
