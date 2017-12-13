@@ -88,10 +88,13 @@ offset=0&limit=2&type=index,me,verify
 Response:
 ```json
 {
-    "resultCode": 0,
-    "resultData": [
+    "offset": 0,
+    "limit": 2,
+    "next": "games?offset=2&limit=2&type=index",
+    "href": "games?offset=0&limit=2&type=index",
+    "items": [
         {
-            "id": 21,
+            "id": 25,
             "account": "apple",
             "userid": 88,
             "title": "steemitgame",
@@ -103,12 +106,12 @@ Response:
             "gameIndex": "xxxx",
             "vote": 0,
             "payout": 0,
-            "createtime": 1513060689,
-            "updatetime": 1513060689,
+            "createtime": 1513151706,
+            "updatetime": 1513151706,
             "status": 0
         },
         {
-            "id": 14,
+            "id": 24,
             "account": "apple",
             "userid": 88,
             "title": "steemitgame",
@@ -120,11 +123,12 @@ Response:
             "gameIndex": "xxxx",
             "vote": 0,
             "payout": 0,
-            "createtime": 1513042517,
-            "updatetime": 1513042517,
+            "createtime": 1513147809,
+            "updatetime": 1513147809,
             "status": 0
         }
-    ]
+    ],
+    "totalCount": 12
 }
 ```
 ## Logout
