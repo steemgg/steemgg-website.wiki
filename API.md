@@ -82,7 +82,7 @@ Cookie: at=xxx
 ```
 Request:
 ```
-offset=0&limit=2&type=index,me,verify
+offset=0&limit=2&type=index,me,audit
 ```
 
 Response:
