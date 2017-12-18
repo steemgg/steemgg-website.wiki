@@ -74,8 +74,75 @@ Response:
 }
 ```
 
+## Update Game
+### PATCH /game/{gameId}
+
+```
+Cookie: at=xx
+Content-Type: application/json
+```
+
+Request:
+```json
+    {
+        "title": "1s111",
+        "coverImg": "xxx",
+        "desc": "steemit desc",
+        "category": "cate1",
+        "activity": "sdfsd",
+        "comment": "xxxx",
+        "gameIndex": "xxxx"
+    }
+```
+
+Response:
+HTTPCODE 200 OK 
+
+## Delete Game
+### Delete /game/{gameId}
+
+```
+Cookie: at=xx
+Content-Type: application/json
+```
+
+Response:
+HTTPCODE 200 OK 
+
+
+## Game Detail
+### Get /game/{gameId}
+
+```
+Cookie: at=xx
+Content-Type: application/json
+```
+
+Response:
+```json
+[
+    {
+        "id": 14,
+        "account": "apple",
+        "userid": 88,
+        "title": "1s111",
+        "coverImg": "xxx",
+        "desc": "steemit desc",
+        "category": "cate1",
+        "activity": "sdfsd",
+        "comment": "xxxx",
+        "gameIndex": "xxxx",
+        "vote": 0,
+        "payout": 0,
+        "createtime": 1513042517,
+        "updatetime": 1513562757,
+        "status": 3
+    }
+]
+```
+
 ## List Game
-### GET /list
+### GET /games
 
 ```
 Cookie: at=xxx
