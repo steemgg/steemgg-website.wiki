@@ -50,14 +50,19 @@ Request:
 	"description":"steemit desc",
 	"category":"cate1",
 	"gameUrl":"xxxx",
-	"parentId":"0",  //父节点文章ID，新增文章为0
+	"parentId":"0",  
 	"tags":"xx;abc;ss;",
 	"version":"1.0.0",
 	"activityTitle":"steemitgame",
 	"activityDescription":"steemitgame",
-	"reward":"100" //100为 100%steemsp ,50 为50% SBD 50% steemsp
+	"reward":"100" 
 }
+
+
+parentId：父节点文章ID，新增文章为0_
+reward：100为 100%steemsp ,50 为50% SBD 50% steemsp_
 ```
+
 
 Response:
 ```json
