@@ -51,14 +51,14 @@ Request:
 	"category":"cate1",
 	"gameUrl":"xxxx",
 	"parentId":"0",  
-	"tags":"xx;abc;ss;",
+	"tags":";xx;abc;ss;",
 	"version":"1.0.0",
 	"activityTitle":"steemitgame",
 	"activityDescription":"steemitgame",
 	"reward":"100" 
 }
 
-
+tags:  以分号间隔
 parentId：父节点文章ID，新增文章为0_
 reward：100为 100%steemsp ,50 为50% SBD 50% steemsp_
 ```
