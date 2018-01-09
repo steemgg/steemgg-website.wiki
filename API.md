@@ -45,13 +45,17 @@ Content-Type: application/json
 Request:
 ```json
 {
-    "title": "steemitgame",
-    "coverImg": "xxx",
-    "desc": "steemit desc",
-    "category": "cate1",
-    "gameIndex": "xxxx",
-    "activity": "sdfsd",
-    "comment": "xxxx"
+	"title":"steemitgame",
+	"coverImage":"xxx",
+	"description":"steemit desc",
+	"category":"cate1",
+	"gameUrl":"xxxx",
+	"parentId":"0",  //父节点文章ID，新增文章为0
+	"tags":"xx;abc;ss;",
+	"version":"1.0.0",
+	"activityTitle":"steemitgame",
+	"activityDescription":"steemitgame",
+	"reward":"100" //100为 100%steemsp ,50 为50% SBD 50% steemsp
 }
 ```
 
@@ -59,18 +63,23 @@ Response:
 ```json
 {
     "title": "steemitgame",
-    "coverImg": "xxx",
-    "desc": "steemit desc",
+    "coverImage": "xxx",
+    "description": "steemit desc",
     "category": "cate1",
-    "gameIndex": "xxxx",
-    "activity": "sdfsd",
-    "comment": "xxxx",
-    "userid": 88,
-    "account": "apple",
+    "gameUrl": "xxxx",
+    "parentId": "0",
+    "tags": "xx;abc;ss;",
+    "version": "1.0.0",
+    "activityTitle": "steemitgame",
+    "activityDescription": "steemitgame",
+    "reward": "100",
+    "userid": 477514,
+    "account": "steemitgame.test",
     "status": 0,
-    "createtime": 1513151706,
-    "updatetime": 1513151706,
-    "id": 25
+    "created": 1515465610,
+    "lastModified": 1515465610,
+    "permlink": "4cgqpe-steemitgame",
+    "id": 1
 }
 ```
 
