@@ -89,7 +89,7 @@ Response:
 ```
 
 ## Update Game
-### PATCH /v1/game/{gameId}
+### PUT /v1/game/{gameId}
 
 ```
 Cookie: at=xx
@@ -99,13 +99,14 @@ Content-Type: application/json
 Request:
 ```json
     {
-        "title": "1s111",
-        "coverImg": "xxx",
-        "desc": "steemit desc",
-        "category": "cate1",
-        "activity": "sdfsd",
-        "comment": "xxxx",
-        "gameIndex": "xxxx"
+
+            "title": "steemitgame",
+            "coverImage": "xxx",
+            "description": "steemit desc",
+            "category": "cate1",
+            "version": "1.0.0",
+            "tags": "xx;abc;ss;",
+            "gameUrl": "xxxxxxxx"
     }
 ```
 
