@@ -1,5 +1,5 @@
 ## Upload File API
-### POST /upload
+### POST /v1/upload
 
 ```
 Cookie: at=xxx
@@ -18,7 +18,7 @@ Response:
 ```
 
 ## User Info (Steemit Callback)
-### GET /me
+### GET /v1/me
 
 ```
 Cookie: at=xxx
@@ -36,7 +36,7 @@ Response:
 ```
 
 ## Greate Game
-### POST /game
+### POST /v1/game
 
 ```
 Cookie: at=xx
@@ -89,7 +89,7 @@ Response:
 ```
 
 ## Update Game
-### PATCH /game/{gameId}
+### PATCH /v1/game/{gameId}
 
 ```
 Cookie: at=xx
@@ -113,7 +113,7 @@ Response:
 HTTPCODE 200 OK 
 
 ## Delete Game
-### Delete /game/{gameId}
+### Delete /v1/game/{gameId}
 
 ```
 Cookie: at=xx
@@ -125,7 +125,7 @@ HTTPCODE 200 OK
 
 
 ## Game Detail
-### Get /game/{gameId}
+### Get /v1/game/{gameId}
 
 ```
 Cookie: at=xx
@@ -156,7 +156,7 @@ Response:
 ```
 
 ## List Game
-### GET /games
+### GET /v1/games
 
 ```
 Cookie: at=xxx
@@ -203,7 +203,7 @@ Response:
 activity = 1 为结算7天周期内， activity = 0 已结算
 ```
 ## Logout
-GET /logout 
+GET /v1/logout 
 Response:
 ```json
 {
