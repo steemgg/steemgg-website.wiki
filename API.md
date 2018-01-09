@@ -175,42 +175,32 @@ Response:
     "href": "games?offset=0&limit=2&type=index",
     "items": [
         {
-            "id": 25,
-            "account": "apple",
-            "userid": 88,
+  "id": 1,
+            "parentId": 0,
+            "account": "steemitgame.test",
+            "userid": 477514,
             "title": "steemitgame",
-            "coverImg": "xxx",
-            "desc": "steemit desc",
+            "permlink": "4cgqpe-steemitgame",
+            "coverImage": "xxx",
+            "description": "steemit desc",
             "category": "cate1",
-            "activity": "sdfsd",
-            "comment": "xxxx",
-            "gameIndex": "xxxx",
+            "version": "1.0.0",
+            "tags": "xx;abc;ss;",
+            "gameUrl": "xxxx",
             "vote": 0,
             "payout": 0,
-            "createtime": 1513151706,
-            "updatetime": 1513151706,
-            "status": 0
-        },
-        {
-            "id": 24,
-            "account": "apple",
-            "userid": 88,
-            "title": "steemitgame",
-            "coverImg": "xxx",
-            "desc": "steemit desc",
-            "category": "cate1",
-            "activity": "sdfsd",
-            "comment": "xxxx",
-            "gameIndex": "xxxx",
-            "vote": 0,
-            "payout": 0,
-            "createtime": 1513147809,
-            "updatetime": 1513147809,
+            "activityTitle": "steemitgame",
+            "activityDescription": "steemitgame",
+            "reward": 100,
+            "created": 1515465610,
+            "lastModified": 1515465610,
+            "activity": 1,
             "status": 0
         }
     ],
     "totalCount": 12
 }
+activity = 1 为结算7天周期内， activity = 0 已结算
 ```
 ## Logout
 GET /logout 
