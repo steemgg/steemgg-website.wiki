@@ -137,21 +137,27 @@ Response:
 ```json
 [
     {
-        "id": 14,
-        "account": "apple",
-        "userid": 88,
-        "title": "1s111",
-        "coverImg": "xxx",
-        "desc": "steemit desc",
+        "id": 1,
+        "parentId": 0,
+        "account": "steemitgame.test",
+        "userid": 477514,
+        "title": "steemitgame",
+        "permlink": "4cgqpe-steemitgame",
+        "coverImage": "xxx",
+        "description": "steemit desc",
         "category": "cate1",
-        "activity": "sdfsd",
-        "comment": "xxxx",
-        "gameIndex": "xxxx",
+        "version": "1.0.0",
+        "tags": "xx;abc;ss;",
+        "gameUrl": "xxxxxxxx",
         "vote": 0,
         "payout": 0,
-        "createtime": 1513042517,
-        "updatetime": 1513562757,
-        "status": 3
+        "activityTitle": "steemitgame",
+        "activityDescription": "steemitgame",
+        "reward": 100,
+        "created": 1515465610,
+        "lastModified": 1515478462,
+        "activity": 1,
+        "status": 0
     }
 ]
 ```
