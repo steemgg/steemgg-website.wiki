@@ -209,6 +209,23 @@ Response:
 }
 activity = 1 为结算7天周期内， activity = 0 已结算
 ```
+## Comment
+### GET /v1/comment/{author}/{permlink}
+
+```
+Cookie: at=xxx
+Content-Type: application/json
+```
+Request:
+```json
+{
+	"content":"test content"
+}
+```
+
+Response:
+HttpCode :200
+
 ## Logout
 GET /v1/logout 
 Response:
