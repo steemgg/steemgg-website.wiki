@@ -68,9 +68,11 @@ Response:
     "userid": 88,
     "account": "apple",
     "status": 0,
-    "created": 1516588975,
-    "lastModified": 1516588975,
-    "id": 4
+    "vote": 0,
+    "payout": 0,
+    "created": 1516601112,
+    "lastModified": 1516601112,
+    "id": 5
 }
 ```
 
@@ -99,8 +101,10 @@ Response:
     "account": "apple",
     "status": 0,
     "gameid": "4",
-    "lastModified": 1516599748,
-    "permlink": "5bdcfj-steemitgame"
+    "lastModified": 1516601165,
+    "vote": 0,
+    "payout": 0,
+    "permlink": "6jqzyf-steemitgame"
 }
 ```
 
