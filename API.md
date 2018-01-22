@@ -45,22 +45,14 @@ Content-Type: application/json
 Request:
 ```json
 {
-	"title":"steemitgame",
-	"coverImage":"xxx",
-	"description":"steemit desc",
-	"category":"cate1",
-	"gameUrl":"xxxx",
-	"parentId":"0",  
-	"tags":";xx;abc;ss;",
-	"version":"1.0.0",
-	"activityTitle":"steemitgame",
-	"activityDescription":"steemitgame",
-	"reward":"100" 
+    "title": "steemitgame",
+    "coverImage": "xxx",
+    "description": "steemit desc",
+    "category": "cate1",
+    "gameUrl": "xxxx",
+    "version": "1.0.0",
 }
 
-tags:  以分号间隔
-parentId：父节点文章ID，新增文章为0_
-reward：100为 100%steemsp ,50 为50% SBD 50% steemsp_
 ```
 
 
@@ -72,21 +64,46 @@ Response:
     "description": "steemit desc",
     "category": "cate1",
     "gameUrl": "xxxx",
-    "parentId": "0",
-    "tags": "xx;abc;ss;",
     "version": "1.0.0",
-    "activityTitle": "steemitgame",
-    "activityDescription": "steemitgame",
-    "reward": "100",
-    "userid": 477514,
-    "account": "steemitgame.test",
+    "userid": 88,
+    "account": "apple",
     "status": 0,
-    "created": 1515465610,
-    "lastModified": 1515465610,
-    "permlink": "4cgqpe-steemitgame",
-    "id": 1
+    "created": 1516588975,
+    "lastModified": 1516588975,
+    "id": 4
 }
 ```
+
+## Post Game To Steemit
+### POST /v1/post/{gameId}
+
+```
+Cookie: at=xx
+Content-Type: application/json
+```
+Request:
+```json
+{
+    "activityTitle": "steemitgame",
+    "activityDescription": "steemit desc",
+    "tags": "['steemitgame','test','haha']",
+    "reward": 100
+}
+```
+reward：100为100%steemsp ,50为50% SBD 50% steemsp_
+
+Response:
+```json
+{
+    "userid": 88,
+    "account": "apple",
+    "status": 0,
+    "gameid": "4",
+    "lastModified": 1516599748,
+    "permlink": "5bdcfj-steemitgame"
+}
+```
+
 
 ## Update Game
 ### PUT /v1/game/{gameId}
