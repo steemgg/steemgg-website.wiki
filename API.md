@@ -45,12 +45,12 @@ Content-Type: application/json
 Request:
 ```json
 {
-    "title": "steemitgame",
-    "coverImage": "xxx",
-    "description": "steemit desc",
-    "category": "cate1",
-    "gameUrl": "xxxx",
-    "version": "1.0.0",
+  "title":"steemitgame",
+  "coverImage":"{\"path\":\"1516972036037.jpg\",\"hash\":\"Qmcy6aCxrauqXy6WBy9KHbdEe3PwTHiojoU7foQummTJiL\",\"size\":395545}",
+  "description":"steemit desc",
+  "category":"cate1",
+  "gameUrl":"{\"path\":\"1516972036037.jpg\",\"hash\":\"Qmcy6aCxrauqXy6WBy9KHbdEe3PwTHiojoU7foQummTJiL\",\"size\":395545}",
+  "version":"1.0.0"
 }
 
 ```
@@ -60,19 +60,19 @@ Response:
 ```json
 {
     "title": "steemitgame",
-    "coverImage": "xxx",
+    "coverImage": "{\"path\":\"1516972036037.jpg\",\"hash\":\"Qmcy6aCxrauqXy6WBy9KHbdEe3PwTHiojoU7foQummTJiL\",\"size\":395545}",
     "description": "steemit desc",
     "category": "cate1",
-    "gameUrl": "xxxx",
+    "gameUrl": "{\"path\":\"1516972036037.jpg\",\"hash\":\"Qmcy6aCxrauqXy6WBy9KHbdEe3PwTHiojoU7foQummTJiL\",\"size\":395545}",
     "version": "1.0.0",
     "userid": 88,
     "account": "apple",
     "status": 0,
     "vote": 0,
     "payout": 0,
-    "created": 1516601112,
-    "lastModified": 1516601112,
-    "id": 5
+    "created": 1516973352,
+    "lastModified": 1516973352,
+    "id": 14
 }
 ```
 
@@ -156,31 +156,22 @@ Content-Type: application/json
 
 Response:
 ```json
-[
-    {
-        "id": 1,
-        "parentId": 0,
-        "account": "steemitgame.test",
-        "userid": 477514,
-        "title": "steemitgame",
-        "permlink": "4cgqpe-steemitgame",
-        "coverImage": "xxx",
-        "description": "steemit desc",
-        "category": "cate1",
-        "version": "1.0.0",
-        "tags": "xx;abc;ss;",
-        "gameUrl": "xxxxxxxx",
-        "vote": 0,
-        "payout": 0,
-        "activityTitle": "steemitgame",
-        "activityDescription": "steemitgame",
-        "reward": 100,
-        "created": 1515465610,
-        "lastModified": 1515478462,
-        "activity": 1,
-        "status": 0
-    }
-]
+{
+    "id": 15,
+    "account": "apple",
+    "userid": 88,
+    "title": "steemitgame",
+    "coverImage": "{\"path\":\"1516972036037.jpg\",\"hash\":\"Qmcy6aCxrauqXy6WBy9KHbdEe3PwTHiojoU7foQummTJiL\",\"size\":395545}",
+    "description": "steemit desc",
+    "category": "cate1",
+    "version": "1.0.0",
+    "gameUrl": "{\"path\":\"1516972036037.jpg\",\"hash\":\"Qmcy6aCxrauqXy6WBy9KHbdEe3PwTHiojoU7foQummTJiL\",\"size\":395545}",
+    "vote": 0,
+    "payout": 0,
+    "created": 1516973809,
+    "lastModified": 1516973809,
+    "status": 0
+}
 ```
 
 ## List Game
@@ -202,27 +193,20 @@ Response:
     "next": "games?offset=2&limit=2&type=index",
     "href": "games?offset=0&limit=2&type=index",
     "items": [
-        {
-  "id": 1,
-            "parentId": 0,
-            "account": "steemitgame.test",
-            "userid": 477514,
+ {
+            "id": 15,
+            "account": "apple",
+            "userid": 88,
             "title": "steemitgame",
-            "permlink": "4cgqpe-steemitgame",
-            "coverImage": "xxx",
+            "coverImage": "{\"path\":\"1516972036037.jpg\",\"hash\":\"Qmcy6aCxrauqXy6WBy9KHbdEe3PwTHiojoU7foQummTJiL\",\"size\":395545}",
             "description": "steemit desc",
             "category": "cate1",
             "version": "1.0.0",
-            "tags": "xx;abc;ss;",
-            "gameUrl": "xxxx",
+            "gameUrl": "{\"path\":\"1516972036037.jpg\",\"hash\":\"Qmcy6aCxrauqXy6WBy9KHbdEe3PwTHiojoU7foQummTJiL\",\"size\":395545}",
             "vote": 0,
             "payout": 0,
-            "activityTitle": "steemitgame",
-            "activityDescription": "steemitgame",
-            "reward": 100,
-            "created": 1515465610,
-            "lastModified": 1515465610,
-            "activity": 1,
+            "created": 1516973809,
+            "lastModified": 1516973809,
             "status": 0
         }
     ],
