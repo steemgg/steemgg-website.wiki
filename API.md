@@ -77,7 +77,7 @@ Response:
 ```
 
 ## Post Game To Steemit
-### POST /v1/post/{gameId}
+### POST /v1/post
 
 ```
 Cookie: at=xx
@@ -86,6 +86,7 @@ Content-Type: application/json
 Request:
 ```json
 {
+    "id":"1",
     "activityTitle": "steemitgame",
     "activityDescription": "steemit desc",
     "tags": "['steemitgame','test','haha']",
