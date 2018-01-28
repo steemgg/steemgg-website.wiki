@@ -194,7 +194,7 @@ Cookie: at=xxx
 ```
 Request:
 ```
-offset=0&limit=2&type=index,me,audit
+offset=0&limit=2&type=index/me/audit&category=rpg&sort=desc/asc&column=created/vote/payout
 ```
 
 Response:
@@ -224,7 +224,6 @@ Response:
     ],
     "totalCount": 12
 }
-activity = 1 为结算7天周期内， activity = 0 已结算
 ```
 ## Comment
 ### GET /v1/comment/{author}/{permlink}
