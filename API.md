@@ -171,7 +171,18 @@ Response:
     "payout": 0,
     "created": 1516973809,
     "lastModified": 1516973809,
-    "status": 0
+    "status": 0,
+    "activities": [{
+            "id": 18,
+            "gameid": 18,
+            "account": "steemitgame.test",
+            "userid": 477514,
+            "permlink": "6z97ty-steemitgame",
+            "vote": 0,
+            "payout": 0,
+            "lastModified": 1517110948,
+            "status": 0
+        }]
 }
 ```
 
