@@ -86,7 +86,7 @@ Content-Type: application/json
 Request:
 ```json
 {
-    "id":"1",
+    "gameid":"1",
     "activityTitle": "steemitgame",
     "activityDescription": "steemit desc",
     "tags": "['steemitgame','test','haha']",
