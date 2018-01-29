@@ -194,7 +194,7 @@ Cookie: at=xxx
 ```
 Request:
 ```
-offset=0&limit=2&type=index/me/audit&category=rpg&sort=desc/asc&column=created/vote/payout
+offset=0&limit=2&type=index/me/audit&category=rpg&sort=created/vote/payout_desc/asc&column
 ```
 
 Response:
@@ -226,7 +226,7 @@ Response:
 }
 ```
 ## Comment
-### GET /v1/comment/{author}/{permlink}
+### POST /v1/comment/{author}/{permlink}
 
 ```
 Cookie: at=xxx
@@ -237,6 +237,24 @@ Request:
 {
 	"content":"test content"
 }
+```
+
+Response:
+HttpCode :200
+
+## Vote
+### POST /v1/vote/{author}/{permlink}
+
+```
+Cookie: at=xxx
+Content-Type: application/json
+```
+Request:
+```json
+{
+	"weight": "2000"
+}
+
 ```
 
 Response:
