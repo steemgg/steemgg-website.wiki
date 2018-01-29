@@ -260,6 +260,16 @@ Request:
 Response:
 HttpCode :200
 
+## Audit Game
+### POST /v1/audit/{gameid}
+```
+Cookie: at=xxx
+Content-Type: application/json
+```
+Response:
+HttpCode :200
+
+
 ## Logout
 GET /v1/logout 
 Response:
