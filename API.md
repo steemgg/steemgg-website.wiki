@@ -86,10 +86,10 @@ Content-Type: application/json
 Request:
 ```json
 {
-    "gameid":"1",
+    "gameid":17,
     "activityTitle": "steemitgame",
     "activityDescription": "steemit desc",
-    "tags": "['steemitgame','test','haha']",
+    "tags": ["steemitgame","test","haha"],
     "reward": 100
 }
 ```
