@@ -266,6 +266,33 @@ HttpCode :200
 Cookie: at=xxx
 Content-Type: application/json
 ```
+Request:
+```json
+{
+	"status":"1",
+	"comment":"sssss"
+}
+```
+status：1为审核通过 ,2为审核未通过，0为未审核
+
+Response:
+HttpCode :200
+
+## Report Game
+### POST /v1/report/{gameid}
+```
+Cookie: at=xxx
+Content-Type: application/json
+```
+Request:
+```json
+{
+	"report":"1",
+	"comment":"report"
+}
+```
+report：1为举报游戏 ,0为取消举报
+
 Response:
 HttpCode :200
 
