@@ -127,7 +127,6 @@ Request:
             "description": "steemit desc",
             "category": "cate1",
             "version": "1.0.0",
-            "tags": "xx;abc;ss;",
             "gameUrl": "xxxxxxxx"
     }
 ```
@@ -240,6 +239,7 @@ Request:
 ```
 
 Response:
+
 HttpCode :200
 
 ## Vote
@@ -276,6 +276,13 @@ Request:
 status：1为审核通过 ,2为审核未通过，0为未审核
 
 Response:
+{
+    "comment": "report xxxx",
+    "parentAuthor": "steemitgame.test",
+    "parentPermlink": "5mjkok-abcssss",
+    "author": "steemitgame.test",
+    "permlink": "re-steemitgametest-5mjkok-abcssss-20180206t090125670z"
+}
 HttpCode :200
 
 ## Report Game
@@ -294,6 +301,13 @@ Request:
 report：1为举报游戏 ,0为取消举报
 
 Response:
+{
+    "comment": "report xxxx",
+    "parentAuthor": "steemitgame.test",
+    "parentPermlink": "5mjkok-abcssss",
+    "author": "steemitgame.test",
+    "permlink": "re-steemitgametest-5mjkok-abcssss-20180206t090125670z"
+}
 HttpCode :200
 
 
