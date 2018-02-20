@@ -31,7 +31,7 @@ Response:
     "userid": 8888,
     "role": 0,
     "status": 1,
-    "createtime": 1512979468
+    "createtime": "2018-02-02T14:50:56Z"
 }
 ```
 
@@ -70,8 +70,8 @@ Response:
     "status": 0,
     "vote": 0,
     "payout": 0,
-    "created": 1516973352,
-    "lastModified": 1516973352,
+    "created": "2018-02-02T14:50:56Z",
+    "lastModified": "2018-02-02T14:50:56Z",
     "id": 14
 }
 ```
@@ -102,7 +102,7 @@ Response:
     "account": "apple",
     "status": 0,
     "gameid": "4",
-    "lastModified": 1516601165,
+    "lastModified": "2018-02-02T14:50:56Z",
     "vote": 0,
     "payout": 0,
     "permlink": "6jqzyf-steemitgame"
@@ -168,8 +168,8 @@ Response:
     "gameUrl": "{\"path\":\"1516972036037.jpg\",\"hash\":\"Qmcy6aCxrauqXy6WBy9KHbdEe3PwTHiojoU7foQummTJiL\",\"size\":395545}",
     "vote": 0,
     "payout": 0,
-    "created": 1516973809,
-    "lastModified": 1516973809,
+    "created": "2018-02-02T14:50:56Z",
+    "lastModified": "2018-02-02T14:50:56Z",
     "status": 0,
     "activities": [{
             "id": 18,
@@ -179,7 +179,7 @@ Response:
             "permlink": "6z97ty-steemitgame",
             "vote": 0,
             "payout": 0,
-            "lastModified": 1517110948,
+            "lastModified": "2018-02-02T14:50:56Z",
             "status": 0
         }]
 }
@@ -193,7 +193,7 @@ Cookie: at=xxx
 ```
 Request:
 ```
-offset=0&limit=2&type=index/me/audit&category=rpg&sort=created/vote/payout_desc/asc&column
+offset=0&limit=2&type=index/me/audit&category=rpg&sort=created/vote/payout_desc/asc&column&report=1/0&status=0/1/2/3
 ```
 
 Response:
@@ -216,8 +216,8 @@ Response:
             "gameUrl": "{\"path\":\"1516972036037.jpg\",\"hash\":\"Qmcy6aCxrauqXy6WBy9KHbdEe3PwTHiojoU7foQummTJiL\",\"size\":395545}",
             "vote": 0,
             "payout": 0,
-            "created": 1516973809,
-            "lastModified": 1516973809,
+            "created": "2018-02-02T14:50:56Z",
+            "lastModified": "2018-02-02T14:50:56Z",
             "status": 0
         }
     ],
