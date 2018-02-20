@@ -276,6 +276,7 @@ Request:
 status：1为审核通过 ,2为审核未通过，0为未审核
 
 Response:
+```json
 {
     "comment": "report xxxx",
     "parentAuthor": "steemitgame.test",
@@ -283,6 +284,7 @@ Response:
     "author": "steemitgame.test",
     "permlink": "re-steemitgametest-5mjkok-abcssss-20180206t090125670z"
 }
+```
 HttpCode :200
 
 ## Report Game
@@ -301,6 +303,7 @@ Request:
 report：1为举报游戏 ,0为取消举报
 
 Response:
+```json
 {
     "comment": "report xxxx",
     "parentAuthor": "steemitgame.test",
@@ -308,6 +311,7 @@ Response:
     "author": "steemitgame.test",
     "permlink": "re-steemitgametest-5mjkok-abcssss-20180206t090125670z"
 }
+```
 HttpCode :200
 
 
