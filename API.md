@@ -31,7 +31,7 @@ Response:
     "userid": 8888,
     "role": 0,
     "status": 1,
-    "createtime": "2018-02-02T14:50:56Z"
+    "created": "2018-02-02T14:50:56Z"
 }
 ```
 
