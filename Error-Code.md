@@ -6,9 +6,6 @@
 | 102  | permission denied     |
 | 200  | steemit api failed    |
 | 300  | db error              |
-| 400  | post game failed      |
-| 401  | vote game failed      |
-| 402  | comment game failed   |
 | 500  | update game failed    |
 | 501  | delete game failed    |
 | 502  | game not found        |
