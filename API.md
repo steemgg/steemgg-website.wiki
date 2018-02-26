@@ -193,7 +193,7 @@ Cookie: at=xxx
 ```
 Request:
 ```
-offset=0&limit=2&type=index/me/audit&category=rpg&sort=created/vote/payout_desc/asc&column&report=1/0&status=0/1/2/3
+offset=0&limit=2&creator=xxx&category=rpg&sort=created/vote/payout_desc/asc&column&report=1/0&status=0/1/2/3
 ```
 
 Response:
@@ -201,8 +201,8 @@ Response:
 {
     "offset": 0,
     "limit": 2,
-    "next": "games?offset=2&limit=2&type=index",
-    "href": "games?offset=0&limit=2&type=index",
+    "next": "",
+    "href": "game?offset=0&pageSize=20&category=&sort=desc&column=created&creator=steemitgame.test&status=0&report=0",
     "items": [
  {
             "id": 15,
