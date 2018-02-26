@@ -202,7 +202,7 @@ Response:
     "offset": 0,
     "limit": 2,
     "next": "",
-    "href": "game?offset=0&pageSize=20&category=&sort=desc&column=created&creator=steemitgame.test&status=0&report=0",
+    "href": "/v1/game?offset=0&pageSize=20&category=&sort=desc&column=created&creator=steemitgame.test&status=0&report=0",
     "items": [
  {
             "id": 15,
