@@ -181,7 +181,29 @@ Response:
             "payout": 0,
             "lastModified": "2018-02-02T14:50:56Z",
             "status": 0
-        }]
+        }],
+    "reportComments": [
+        {
+            "id": 8,
+            "gameid": 9,
+            "account": "steemitgame.test",
+            "permlink": "re-steemitgametest-5mjkok-abcssss-20180312t082043516z",
+            "userid": 477514,
+            "comment": "report ",
+            "lastModified": "2018-03-12T08:20:49Z"
+        }
+    ],
+    "auditComments": [
+        {
+            "id": 8,
+            "gameid": 9,
+            "account": "steemitgame.test",
+            "permlink": "re-steemitgametest-5mjkok-abcssss-20180312t082043516z",
+            "userid": 477514,
+            "comment": "report ",
+            "lastModified": "2018-03-12T08:20:49Z"
+        }
+    ]
 }
 ```
 
