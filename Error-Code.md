@@ -12,6 +12,8 @@
 | 500  | update game failed    |
 | 501  | delete game failed    |
 | 502  | game not found        |
+| 503  | activity not found    |
+| 504  | you have reported this game|
 | 700  | get test data failed  |
 | 701  | file upload failed    |
 | 702  | ipfs upload failed    |
