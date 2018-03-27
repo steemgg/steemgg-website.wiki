@@ -215,7 +215,7 @@ Cookie: at=xxx
 ```
 Request:
 ```
-offset=0&limit=2&creator=xxx&category=rpg&sort=created/vote/payout_desc/asc&column&report=1/0&status=0/1/2/3
+offset=0&limit=2&creator=xxx&category=rpg&sort=created/vote/payout_desc/asc&column&report=1/0&status=0/1/2/3&recommend=0/1
 ```
 
 Response:
@@ -240,7 +240,8 @@ Response:
             "payout": 0,
             "created": "2018-02-02T14:50:56Z",
             "lastModified": "2018-02-02T14:50:56Z",
-            "status": 0
+            "status": 0,
+            "recommend": 1
         }
     ],
     "totalCount": 12
