@@ -171,6 +171,7 @@ Response:
     "created": "2018-02-02T14:50:56Z",
     "lastModified": "2018-02-02T14:50:56Z",
     "status": 0,
+    "recommend": 0,
     "activities": [{
             "id": 18,
             "gameid": 18,
