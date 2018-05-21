@@ -71,6 +71,7 @@ Response:
     "status": 0,
     "vote": 0,
     "payout": 0,
+    "activities": 1,
     "created": "2018-02-02T14:50:56Z",
     "lastModified": "2018-02-02T14:50:56Z",
     "id": 14
@@ -240,6 +241,7 @@ Response:
             "gameUrl": "{\"path\":\"1516972036037.jpg\",\"hash\":\"Qmcy6aCxrauqXy6WBy9KHbdEe3PwTHiojoU7foQummTJiL\",\"size\":395545}",
             "vote": 0,
             "payout": 0,
+            "activities": 1,
             "created": "2018-02-02T14:50:56Z",
             "lastModified": "2018-02-02T14:50:56Z",
             "status": 0,
