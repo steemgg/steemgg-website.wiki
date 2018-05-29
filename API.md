@@ -74,8 +74,8 @@ Response:
     "vote": 0,
     "payout": 0,
     "activities": 1,
-  "width":1000,
-  "height":800,
+    "width":1000,
+    "height":800,
     "created": "2018-02-02T14:50:56Z",
     "lastModified": "2018-02-02T14:50:56Z",
     "id": 14
@@ -133,7 +133,9 @@ Request:
             "description": "steemit desc",
             "category": "cate1",
             "version": "1.0.0",
-            "gameUrl": "xxxxxxxx"
+            "gameUrl": "xxxxxxxx",
+            "width":1000,
+            "height":800
     }
 ```
 
@@ -178,6 +180,8 @@ Response:
     "lastModified": "2018-02-02T14:50:56Z",
     "status": 0,
     "recommend": 0,
+    "width":1000,
+    "height":800,
     "activities": [{
             "id": 18,
             "gameid": 18,
@@ -246,6 +250,8 @@ Response:
             "vote": 0,
             "payout": 0,
             "activities": 1,
+            "width":1000,
+            "height":800,
             "created": "2018-02-02T14:50:56Z",
             "lastModified": "2018-02-02T14:50:56Z",
             "status": 0,
