@@ -51,7 +51,16 @@ Request:
   "description":"steemit desc",
   "category":"cate1",
   "gameUrl":"{\"path\":\"1516972036037.jpg\",\"hash\":\"Qmcy6aCxrauqXy6WBy9KHbdEe3PwTHiojoU7foQummTJiL\",\"size\":395545}",
-  "version":"1.0.0"
+  "version":"1.0.0",
+{
+  "title":"steemitgame",
+  "coverImage":"{\"path\":\"1516972036037.jpg\",\"hash\":\"Qmcy6aCxrauqXy6WBy9KHbdEe3PwTHiojoU7foQummTJiL\",\"size\":395545}",
+  "description":"steemit desc",
+  "category":"cate1",
+  "gameUrl":"{\"path\":\"1516972036037.jpg\",\"hash\":\"Qmcy6aCxrauqXy6WBy9KHbdEe3PwTHiojoU7foQummTJiL\",\"size\":395545}",
+  "version":"1.0.0",
+  "width":1000,
+  "height":800
 }
 
 ```
@@ -72,6 +81,8 @@ Response:
     "vote": 0,
     "payout": 0,
     "activities": 1,
+  "width":1000,
+  "height":800,
     "created": "2018-02-02T14:50:56Z",
     "lastModified": "2018-02-02T14:50:56Z",
     "id": 14
