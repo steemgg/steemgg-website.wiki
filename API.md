@@ -135,7 +135,8 @@ Request:
             "version": "1.0.0",
             "gameUrl": "xxxxxxxx",
             "width":1000,
-            "height":800
+            "height":800,
+            "recommend":1
     }
 ```
 
