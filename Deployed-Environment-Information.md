@@ -8,7 +8,7 @@
 
 # staging
 * deploy: auto
-* branch: master (latest commit or stable tag)
+* branch: master (latest commit)
 * repo: https://github.com/steemgg/ui-staging
 * UI url: https://ui-staging.steemgg.com 
 * API url: https://api-staging.steemgg.com
