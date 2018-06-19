@@ -4,6 +4,7 @@
 * repo：https://github.com/steemgg/ui-dev
 * UI url：https://ui-dev.steemgg.com
 * API url：https://api-dev.steemgg.com 
+* IPFS url: https://ipfs.io/ipfs/
 
 # staging
 * deploy: auto
@@ -11,6 +12,7 @@
 * repo: https://github.com/steemgg/ui-staging
 * UI url: https://ui-staging.steemgg.com 
 * API url: https://api-staging.steemgg.com
+* IPFS url: https://ipfs.io/ipfs/
 
 # prod
 * Deploy: manual
@@ -18,3 +20,4 @@
 * repo: https://github.com/steemgg/ui-prod
 * UI url: https://steemgg.com
 * API url: https://api.steemgg.com 
+* IPFS url: https://ipfs.steemgg.com/ipfs/
