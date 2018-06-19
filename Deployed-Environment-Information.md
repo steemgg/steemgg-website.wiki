@@ -6,8 +6,8 @@
 * API url：https://api-dev.steemgg.com 
 
 # staging
-# deploy: auto
-# branch: master (latest commit 或者 指定的tag)
+* deploy: auto
+* branch: master (latest commit 或者 指定的tag)
 * repo: https://github.com/steemgg/ui-staging
 * UI url: https://ui-staging.steemgg.com 
 * API url: https://api-staging.steemgg.com
