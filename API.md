@@ -352,6 +352,52 @@ Response:
 ```
 HttpCode :200
 
+## Auditor List
+GET /v1/auditor
+
+Response:
+```json
+{
+    "auditors": [
+        {
+            "id": 7,
+            "account": "apple",
+            "userid": 88,
+            "role": 1,
+            "status": 1,
+            "created": "2017-1211T08:04:28Z"
+        },
+        {
+            "id": 8,
+            "account": "kiwi",
+            "userid": 888,
+            "role": 1,
+            "status": 1,
+            "created": "2017-1211T08:04:28Z"
+        },
+        {
+            "id": 16,
+            "account": "stg.audit",
+            "userid": 729261,
+            "role": 1,
+            "status": 1,
+            "created": "2018-0206T10:10:24Z"
+        }
+    ]
+}
+```
+
+## Add Auditor
+PUT v1/auditor/{account}
+
+Response:
+HttpCode :200
+
+## Delete Auditor
+DELETE v1/auditor/{account}
+
+Response:
+HttpCode :200
 
 ## Logout
 GET /v1/logout 
