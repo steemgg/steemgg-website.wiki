@@ -1,5 +1,5 @@
 ## Upload File API
-### POST /v1/upload
+### POST /api/v1/upload
 
 ```
 Cookie: at=xxx
@@ -18,7 +18,7 @@ Response:
 ```
 
 ## User Info (Steemit Callback)
-### GET /v1/me
+### GET /api/v1/me
 
 ```
 Cookie: at=xxx
@@ -37,7 +37,7 @@ Response:
 ```
 
 ## Greate Game
-### POST /v1/game
+### POST /api/v1/game
 
 ```
 Cookie: at=xx
@@ -83,7 +83,7 @@ Response:
 ```
 
 ## Post Game To Steemit
-### POST /v1/post
+### POST /api/v1/post
 
 ```
 Cookie: at=xx
@@ -117,7 +117,7 @@ Response:
 
 
 ## Update Game
-### PUT /v1/game/{gameId}
+### PUT /api/v1/game/{gameId}
 
 ```
 Cookie: at=xx
@@ -144,7 +144,7 @@ Response:
 HTTPCODE 200 OK 
 
 ## Delete Game
-### Delete /v1/game/{gameId}
+### Delete /api/v1/game/{gameId}
 
 ```
 Cookie: at=xx
@@ -156,7 +156,7 @@ HTTPCODE 200 OK
 
 
 ## Game Detail
-### Get /v1/game/{gameId}
+### Get /api/v1/game/{gameId}
 
 ```
 Cookie: at=xx
@@ -220,7 +220,7 @@ Response:
 ```
 
 ## List Game
-### GET /v1/games
+### GET /api/v1/games
 
 ```
 Cookie: at=xxx
@@ -263,7 +263,7 @@ Response:
 }
 ```
 ## Comment
-### POST /v1/comment/{author}/{permlink}
+### POST /api/v1/comment/{author}/{permlink}
 
 ```
 Cookie: at=xxx
@@ -281,7 +281,7 @@ Response:
 HttpCode :200
 
 ## Vote
-### POST /v1/vote/{author}/{permlink}
+### POST /api/v1/vote/{author}/{permlink}
 
 ```
 Cookie: at=xxx
@@ -299,7 +299,7 @@ Response:
 HttpCode :200
 
 ## Audit Game
-### POST /v1/audit/{gameid}
+### POST /api/v1/audit/{gameid}
 ```
 Cookie: at=xxx
 Content-Type: application/json
@@ -326,7 +326,7 @@ Response:
 HttpCode :200
 
 ## Report Game
-### POST /v1/report/{gameid}
+### POST /api/v1/report/{gameid}
 ```
 Cookie: at=xxx
 Content-Type: application/json
@@ -353,7 +353,7 @@ Response:
 HttpCode :200
 
 ## Auditor List
-GET /v1/auditor
+GET /api/v1/auditor
 
 Response:
 ```json
@@ -388,25 +388,43 @@ Response:
 ```
 
 ## Add Auditor
-PUT v1/auditor/{account}
+PUT /api/v1/auditor/{account}
 
 Response:
 HttpCode :200
 
 ## Delete Auditor
-DELETE v1/auditor/{account}
+DELETE /api/v1/auditor/{account}
 
 Response:
 HttpCode :200
 
 ## Logout
-GET /v1/logout 
+GET /api/v1/logout 
 Response:
 ```json
 {
     "resCode": 0
 }
 ```
+
+## Recommend Game
+### PUT /api/recommend/game/{gameId}
+
+```
+Cookie: at=xx
+Content-Type: application/json
+```
+
+Request:
+```json
+    {
+            "recommend":1
+    }
+```
+
+Response:
+HTTPCODE 200 OK 
 
 ## Login Auth (ConnectSteemit v2)
 
