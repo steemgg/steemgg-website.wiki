@@ -409,7 +409,7 @@ Response:
 ```
 
 ## Recommend Game
-### PUT /api/recommend/game/{gameId}
+### PUT /api/v1/recommend/{gameId}
 
 ```
 Cookie: at=xx
