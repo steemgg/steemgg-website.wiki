@@ -426,6 +426,21 @@ Request:
 Response:
 HTTPCODE 200 OK 
 
+## Claim Reward 
+### GET api/v1/claimReward
+
+```
+Cookie: at=xxx
+```
+Request:
+```
+rewardSteem=0.000 STEEM&rewardSbd=0.000 SBD&rewardVest=0.000000 VESTS
+```
+
+Response:
+```json
+```
+
 ## Login Auth (ConnectSteemit v2)
 
 https://v2.steemconnect.com/oauth2/authorize?client_id=steemitgame.app&redirect_uri=http%3A%2F%2Fdev.steemitgame.com%2Fcallback&scope=login,offline,vote,comment,comment_delete,comment_options,custom_json,claim_reward_balance
