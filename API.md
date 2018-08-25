@@ -1,3 +1,13 @@
+
+# Front-End API:
+
+### Get the steemit account from the iframe URL
+
+The steeemit account will be passed into the iframe as the parameter `account`, a typical game URL is something like  
+https://ipfs.io/ipfs/hashOfIndexHTLMFromYourGame?account=bizheng
+  
+# Back-end API: 
+
 ## Upload File API
 ### POST /api/v1/upload
 
