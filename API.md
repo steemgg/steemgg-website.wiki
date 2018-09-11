@@ -106,7 +106,8 @@ Request:
     "activityTitle": "steemitgame",
     "activityDescription": "steemit desc",
     "tags": ["steemitgame","test","haha"],
-    "reward": 100
+    "reward": 100，
+　　 "post":true
 }
 ```
 reward：100为100%steemsp ,50为50% SBD 50% steemsp_
