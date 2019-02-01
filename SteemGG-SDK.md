@@ -1,6 +1,6 @@
 ## What is SteemGG SDK
 
-SteemGG SDK is a javascript util which the game developer can leverage to save the game record (for the current user) back to the SteemGG server and get it back later. 
+SteemGG SDK is a javascript lib which the game developer can leverage to interact with the SteemGG website, like save/retrieve the game record to the SteemGG server, get the leader board data, get the current user information, etc.  
 
 ## How to get the SDK
 
@@ -13,7 +13,7 @@ Or you can call
 ```
 npm install steemgg-sdk
 ```
-to get the steemGG sdk module installed and reference to the *steemgg.sdk.js* under the `dist` folder in your game
+to get the steemGG sdk module installed and import the *steemgg.sdk.js* in your game file
 
 ## How to use the sdk:  
 After you include the sdk javascript to your game, a global variable `steemGG` is available. there are several APIs you can call:
@@ -60,7 +60,7 @@ then init the game based on current user's record, if there is no existing recor
 3. user the `steemGG.setGameRecord(record)` method to store the record back to the server. Put any data you need under the `customField` property of the record JSON object. Make sure you get the `id` and `userId` field set as well. 
 Note: You can get the current user by calling `steemGG.getCurrentUser`
 
-4. If your game needs a leader board, when you save the record, you can pass set the special property `score` under the `customField`, the value is a Number and will be used to rank the user record. 
+4. If your game needs a leader board, when you save the record, you can set the special property `score` under the `customField`, the value must be a *Number* and will be used to rank the user record. 
 
 ## Sample page:
 To make the testing easier, we have a toolkit page which you can load your game into and check whether your code is getting and setting the correct record. 
