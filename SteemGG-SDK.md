@@ -6,7 +6,7 @@ SteemGG SDK is a javascript lib which the game developer can leverage to interac
 
 The easiest way would be put the following tag into the index.html of your game
 ```
-<script src="https://unpkg.com/steemgg-sdk"></script>
+<script src="https://unpkg.com/steemgg-sdk/dist/steemgg.sdk.js"></script>
 ```
 
 Or you can call
