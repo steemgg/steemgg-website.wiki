@@ -73,7 +73,7 @@ steemGG.setDebugMode(true)
 so there will be no encryption, which makes it easier to check the data your game sends. It also means you don't need to call `steemGG.setKey` in debug mode.
 
 ## Coming next: 
-A few new features will coming which includes allow the game to
+A few new features will be coming which allow the game to
 * adjust the height of the game view
 * toggle full-screen mode
 * define more leader board fields (currently only support one based on the `score` field)
